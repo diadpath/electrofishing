@@ -70,3 +70,6 @@ R/_extensions
 *.bak
 *.xlsx
 *.Rproj
+
+
+.dbeaver/
