@@ -100,3 +100,13 @@ GRANT diaspara_admin TO b ;
 GRANT diaspara_admin TO j ;
 
 SELECT version()
+
+CREATE ROLE g**** WITH 
+  NOSUPERUSER
+  NOCREATEDB
+  NOCREATEROLE
+  INHERIT
+  LOGIN
+  CONNECTION LIMIT -1;
+ALTER ROLE g***** WITH password '***********';
+GRANT diaspara_admin TO g************* ;
